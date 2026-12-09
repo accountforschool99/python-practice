@@ -12,7 +12,7 @@ root = screen.getcanvas().winfo_toplevel()   # get the turtle window
 root.attributes("-topmost", True)            # keep it in front
 # --- End of setup code ---
 triangle = turtle.Turtle() # creation of object
-triangle.speed('slowest')
+triangle.speed('slow')
 
 sideL = 60
 for i in range(4):
